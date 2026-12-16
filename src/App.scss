@@ -1,0 +1,41 @@
+@use 'tailwindcss/base';
+@use 'tailwindcss/components';
+@use 'tailwindcss/utilities';
+
+:root {
+    --primary-color: #4f46e5;
+    --secondary-color: #10b981;
+    --background-color: #f9fafb;
+    --text-color: #1f2937;
+}
+
+// App szintű stílusok
+.app-container {
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+// Dark mode specific styles for the game objects
+.dark {
+    .mystery-item {
+        filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.5));
+    }
+}
+
+// Ensure proper contrast for text in dark mode
+.dark {
+    body {
+        background-color: #121212;
+        color: #e5e7eb;
+    }
+
+    .object-list-item {
+        color: #e5e7eb;
+    }
+
+    .object-list-item.found {
+        color: #9ca3af;
+    }
+}
